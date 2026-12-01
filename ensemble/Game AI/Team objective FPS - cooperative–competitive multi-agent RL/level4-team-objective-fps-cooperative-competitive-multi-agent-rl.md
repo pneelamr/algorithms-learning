@@ -60,12 +60,12 @@ The **competitive** (between-team) part is handled by **self-play / league train
 
 ```mermaid
 flowchart TD
-    subgraph Training (centralized)
+    subgraph SG1["Training (centralized)"]
         S["global state s + joint actions a"] --> CR["centralized critic<br/>Q(s, a_1..a_n) / mixing net Q_tot"]
         CR --> CA["credit assignment<br/>(counterfactual advantage / value decomposition)"]
         CA --> UP["update each actor theta_i"]
     end
-    subgraph Execution (decentralized)
+    subgraph SG2["Execution (decentralized)"]
         O1["agent 1 sees o_1"] --> P1["pi_1(a_1|o_1)"]
         O2["agent 2 sees o_2"] --> P2["pi_2(a_2|o_2)"]
         On["agent n sees o_n"] --> Pn["pi_n(a_n|o_n)"]

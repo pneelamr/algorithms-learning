@@ -52,13 +52,13 @@ A recurring question: where is the *risk of declining the greedy capture* and th
 
 ```mermaid
 flowchart LR
-    subgraph Within one game (no learning)
+    subgraph SG1["Within one game (no learning)"]
         S1["state s"] --> M["minimax/alpha-beta to depth d"]
         M --> OC["opportunity cost = V_d(grab) - V_d(plan)"]
         M --> QS["quiescence fixes horizon/tactics"]
         M --> RA["fixed risk attitude:<br/>contempt / minimax-regret"]
     end
-    subgraph Across games (the learning)
+    subgraph SG2["Across games (the learning)"]
         Z["terminal result z (win/draw/loss)"] --> TD["TD / Monte Carlo backup"]
         TD --> W["update theta: eval/policy"]
         W -. "better eval next game" .-> S1

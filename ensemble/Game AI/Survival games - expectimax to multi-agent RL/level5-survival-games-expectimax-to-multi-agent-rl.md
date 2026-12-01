@@ -55,12 +55,12 @@ A subtle but important point that ties back to the chess-era "can we model risk?
 
 ```mermaid
 flowchart LR
-    subgraph Plan under uncertainty (one decision)
+    subgraph SG1["Plan under uncertainty (one decision)"]
         B["belief b over hidden enemies"] --> EX["expectimax / expectiminimax<br/>average over chance (loot, hit, 3rd party)"]
         EX --> OC["opportunity cost = EV(fight) - EV(disengage)"]
         EX --> CV["risk-sensitive objective<br/>(CVaR: don't die)"]
     end
-    subgraph Across many games (learning)
+    subgraph SG2["Across many games (learning)"]
         Z["placement outcome"] --> L["multi-agent RL self-play<br/>PPO + league/PSRO/NFSP"]
         EQ["CFR (2p zero-sum subgames)<br/>regret matching -> Nash"] --> L
         L -. "policy pi_theta, value/belief nets" .-> B

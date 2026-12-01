@@ -51,14 +51,14 @@ The objective is the **cumulative discounted team return** `J = E[Σ_t γ^t R_te
 
 ```mermaid
 flowchart LR
-    subgraph Cooperative axis (within team)
+    subgraph SG1["Cooperative axis (within team)"]
         Q1["Q_1(tau_1,a_1)"] --> MIX["monotonic mixing f_mix(.;s)"]
         Q2["Q_2(tau_2,a_2)"] --> MIX
         Qn["Q_n(tau_n,a_n)"] --> MIX
         MIX --> QT["Q_tot (IGM-consistent)"]
         QT --> CR["credit: COMA counterfactual / value decomposition"]
     end
-    subgraph Competitive axis (between teams)
+    subgraph SG2["Competitive axis (between teams)"]
         SP["self-play vs past/other teams"] --> LG["league / PSRO / PBT"]
         LG --> ES["approximate team-maximin"]
     end

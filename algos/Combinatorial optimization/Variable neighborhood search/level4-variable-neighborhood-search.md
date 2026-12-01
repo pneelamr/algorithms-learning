@@ -82,7 +82,7 @@ So VNS = ILS whose perturbation is a *structured, self-scaling* kick. Both are s
 
 ```mermaid
 flowchart TD
-    S([s ← LocalSearch(construct)]) --> K["k ← 1"]
+    S(["s ← LocalSearch(construct)"]) --> K["k ← 1"]
     K --> SH["Shake: s' ← random point in N_k(s)"]
     SH --> LS["LocalSearch / VND: s'' ← descend(s')"]
     LS --> IMP{"cost(s'') < cost(s)?"}

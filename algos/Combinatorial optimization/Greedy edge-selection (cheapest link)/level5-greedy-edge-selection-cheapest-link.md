@@ -51,7 +51,8 @@ flowchart LR
     C -->|"|F| < n−1"| A
     C -->|"|F| = n−1"| D["close: join the two deg-1 endpoints"]
     D --> E([Hamiltonian tour])
-    classDef m fill:#eee; class A,B,C,D m
+    classDef m fill:#eee
+    class A,B,C,D m
 ```
 
 The control structure is Kruskal with two extra rejections (degree cap, and final-edge special-casing) — the **two-matroid** nature made operational.
