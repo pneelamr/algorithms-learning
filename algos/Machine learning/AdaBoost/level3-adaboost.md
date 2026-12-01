@@ -101,7 +101,7 @@ A rule that's wrong 40% of the time "by count" gets the biggest say, because it'
 
 ## Where it can go wrong
 
-- **One wrong label.** Relabel N3 = (4, 1) as a "face" by mistake and rerun. No sensible rule calls it a face, so it keeps getting missed and its weight climbs from 0.1 to as high as **0.29** within 9 rounds. By round 10 the team has bent itself to fit it: windows (4, 1) and (4, 2) now count as faces, a little "face island" in the middle of the non-faces. AdaBoost trusts labels completely.
+- **One wrong label.** Relabel N3 = (4, 1) as a "face" by mistake and rerun. It sits among the non-faces, so most rules miss it, and every miss pushes its weight back up to about **0.2**, twice its starting 0.1. Later rounds keep coming back to it. By round 10 the team has bent itself to fit it: windows (4, 1) and (4, 2) now count as faces, a little "face island" in the middle of the non-faces. AdaBoost trusts labels completely.
 - **No rule beats a coin flip.** If every stump has weighted error ≥ ½, α ≤ 0 and AdaBoost stalls. That happens with useless features or too weak a rule family.
 - **Rules that can't combine features.** Stumps look at one feature at a time, so the vote is a sum of one-feature effects. A pattern like "face only if e and n are *both* high, or *both* low" can't be built from stumps. Use small trees (depth 2–3) as the weak rules instead.
 - **Too many rounds on noisy data** keeps fitting the noise. Choose the number of rounds on held-out windows.
