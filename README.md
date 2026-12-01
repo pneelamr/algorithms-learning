@@ -3,10 +3,10 @@
 Layered explanations of algorithms, each written at six depths: from a one-analogy ELI5 up to researcher-level notes on state-of-the-art variants and open problems. Topics are grouped by domain:
 
 - **Combinatorial optimization:** 22 algorithms for the Traveling Salesman Problem (TSP), from exact solvers through metaheuristics. All 6 levels written.
-- **Machine learning:** 18 classic algorithms, from PCA to Isolation Forest, all available in Python by 2016. 16 of 18 written at all 6 levels; the rest are queued.
+- **Machine learning:** 18 classic algorithms, from PCA to Isolation Forest, all available in Python by 2016. 17 of 18 written at all 6 levels; the rest are queued.
 - **Game AI:** 3 ensembles that trace game-playing AI from simple greedy play to multi-agent reinforcement learning. All 6 levels written.
 
-So far that is 246 Markdown files: 41 topics × 6 levels.
+So far that is 252 Markdown files: 42 topics × 6 levels.
 
 ## The six levels
 
@@ -101,7 +101,7 @@ Classic algorithms that had a mainstream Python implementation by the end of 201
 | [DBSCAN](algos/Machine%20learning/DBSCAN/) | Unsupervised · density-based clustering | Ester et al. 1996 | scikit-learn 0.9, Sep 2011 | [1](algos/Machine%20learning/DBSCAN/level1-dbscan.md) · [2](algos/Machine%20learning/DBSCAN/level2-dbscan.md) · [3](algos/Machine%20learning/DBSCAN/level3-dbscan.md) · [4](algos/Machine%20learning/DBSCAN/level4-dbscan.md) · [5](algos/Machine%20learning/DBSCAN/level5-dbscan.md) · [6](algos/Machine%20learning/DBSCAN/level6-dbscan.md) |
 | [Random forest](algos/Machine%20learning/Random%20forest/) | Supervised · bagging | Breiman 2001 | scikit-learn 0.10, Jan 2012 | [1](algos/Machine%20learning/Random%20forest/level1-random-forest.md) · [2](algos/Machine%20learning/Random%20forest/level2-random-forest.md) · [3](algos/Machine%20learning/Random%20forest/level3-random-forest.md) · [4](algos/Machine%20learning/Random%20forest/level4-random-forest.md) · [5](algos/Machine%20learning/Random%20forest/level5-random-forest.md) · [6](algos/Machine%20learning/Random%20forest/level6-random-forest.md) |
 | [Gradient boosting](algos/Machine%20learning/Gradient%20boosting/) | Supervised · boosting | Friedman 2001 | scikit-learn 0.11, May 2012 | [1](algos/Machine%20learning/Gradient%20boosting/level1-gradient-boosting.md) · [2](algos/Machine%20learning/Gradient%20boosting/level2-gradient-boosting.md) · [3](algos/Machine%20learning/Gradient%20boosting/level3-gradient-boosting.md) · [4](algos/Machine%20learning/Gradient%20boosting/level4-gradient-boosting.md) · [5](algos/Machine%20learning/Gradient%20boosting/level5-gradient-boosting.md) · [6](algos/Machine%20learning/Gradient%20boosting/level6-gradient-boosting.md) |
-| t-SNE | Unsupervised · visualization | van der Maaten & Hinton 2008 | scikit-learn 0.15, Jul 2014 | — |
+| [t-SNE](algos/Machine%20learning/t-SNE/) | Unsupervised · visualization | van der Maaten & Hinton 2008 | scikit-learn 0.15, Jul 2014 | [1](algos/Machine%20learning/t-SNE/level1-t-sne.md) · [2](algos/Machine%20learning/t-SNE/level2-t-sne.md) · [3](algos/Machine%20learning/t-SNE/level3-t-sne.md) · [4](algos/Machine%20learning/t-SNE/level4-t-sne.md) · [5](algos/Machine%20learning/t-SNE/level5-t-sne.md) · [6](algos/Machine%20learning/t-SNE/level6-t-sne.md) |
 | Isolation Forest | Unsupervised · anomaly detection | Liu, Ting & Zhou 2008 | scikit-learn 0.18, Sep 2016 | — |
 
 ## Game-AI ensembles
