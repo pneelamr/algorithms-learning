@@ -3,10 +3,10 @@
 Layered explanations of algorithms, each written at six depths: from a one-analogy ELI5 up to researcher-level notes on state-of-the-art variants and open problems. Topics are grouped by domain:
 
 - **Combinatorial optimization:** 22 algorithms for the Traveling Salesman Problem (TSP), from exact solvers through metaheuristics. All 6 levels written.
-- **Machine learning:** 18 classic algorithms, from PCA to Isolation Forest, all available in Python by 2016. PCA is written at all 6 levels; the other 17 are queued.
+- **Machine learning:** 18 classic algorithms, from PCA to Isolation Forest, all available in Python by 2016. 4 of 18 written at all 6 levels; the rest are queued.
 - **Game AI:** 3 ensembles that trace game-playing AI from simple greedy play to multi-agent reinforcement learning. All 6 levels written.
 
-So far that is 156 Markdown files: 26 topics × 6 levels.
+So far that is 174 Markdown files: 29 topics × 6 levels.
 
 ## The six levels
 
@@ -86,9 +86,9 @@ Classic algorithms that had a mainstream Python implementation by the end of 201
 | Algorithm | Kind | Introduced | First in Python | Levels |
 |---|---|---|---|---|
 | [Principal component analysis (PCA)](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/) | Unsupervised · dimensionality reduction | Pearson 1901, Hotelling 1933 | scikit-learn 0.5, Oct 2010 | [1](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/level1-principal-component-analysis-pca.md) · [2](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/level2-principal-component-analysis-pca.md) · [3](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/level3-principal-component-analysis-pca.md) · [4](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/level4-principal-component-analysis-pca.md) · [5](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/level5-principal-component-analysis-pca.md) · [6](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/level6-principal-component-analysis-pca.md) |
-| k-nearest neighbors | Supervised · classification & regression | Fix & Hodges 1951, Cover & Hart 1967 | scikit-learn 0.4, Aug 2010 | — |
-| k-means | Unsupervised · clustering | Lloyd 1957, MacQueen 1967 | scikit-learn 0.5, Oct 2010 | — |
-| Perceptron | Supervised · linear classifier | Rosenblatt 1958 | scikit-learn 0.11, May 2012 | — |
+| [k-nearest neighbors](algos/Machine%20learning/k-nearest%20neighbors/) | Supervised · classification & regression | Fix & Hodges 1951, Cover & Hart 1967 | scikit-learn 0.4, Aug 2010 | [1](algos/Machine%20learning/k-nearest%20neighbors/level1-k-nearest-neighbors.md) · [2](algos/Machine%20learning/k-nearest%20neighbors/level2-k-nearest-neighbors.md) · [3](algos/Machine%20learning/k-nearest%20neighbors/level3-k-nearest-neighbors.md) · [4](algos/Machine%20learning/k-nearest%20neighbors/level4-k-nearest-neighbors.md) · [5](algos/Machine%20learning/k-nearest%20neighbors/level5-k-nearest-neighbors.md) · [6](algos/Machine%20learning/k-nearest%20neighbors/level6-k-nearest-neighbors.md) |
+| [k-means](algos/Machine%20learning/k-means/) | Unsupervised · clustering | Lloyd 1957, MacQueen 1967 | scikit-learn 0.5, Oct 2010 | [1](algos/Machine%20learning/k-means/level1-k-means.md) · [2](algos/Machine%20learning/k-means/level2-k-means.md) · [3](algos/Machine%20learning/k-means/level3-k-means.md) · [4](algos/Machine%20learning/k-means/level4-k-means.md) · [5](algos/Machine%20learning/k-means/level5-k-means.md) · [6](algos/Machine%20learning/k-means/level6-k-means.md) |
+| [Perceptron](algos/Machine%20learning/Perceptron/) | Supervised · linear classifier | Rosenblatt 1958 | scikit-learn 0.11, May 2012 | [1](algos/Machine%20learning/Perceptron/level1-perceptron.md) · [2](algos/Machine%20learning/Perceptron/level2-perceptron.md) · [3](algos/Machine%20learning/Perceptron/level3-perceptron.md) · [4](algos/Machine%20learning/Perceptron/level4-perceptron.md) · [5](algos/Machine%20learning/Perceptron/level5-perceptron.md) · [6](algos/Machine%20learning/Perceptron/level6-perceptron.md) |
 | Logistic regression | Supervised · classification | Cox 1958 | scikit-learn 0.4, Aug 2010 | — |
 | Naive Bayes | Supervised · probabilistic classifier | Maron 1961 | scikit-learn 0.4, Aug 2010 (multinomial / Bernoulli: 0.9, Sep 2011) | — |
 | Hierarchical agglomerative clustering (Ward) | Unsupervised · hierarchical clustering | Ward 1963 | SciPy `cluster.hierarchy` before 2010; scikit-learn `AgglomerativeClustering` 0.15, Jul 2014 | — |
