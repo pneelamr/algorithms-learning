@@ -17,6 +17,22 @@ The practical algorithm has barely changed since. The research frontier is about
 - What survives adversarial corruption or privacy constraints?
 - How should the number of components be inferred?
 
+**Map of the field.** How the lines of work in this file connect:
+
+```mermaid
+flowchart TD
+    GMM["Gaussian mixtures: Pearson 1894, method of moments"]
+    GMM --> EM["Maximum likelihood (1966–70) → EM (Dempster, Laird and Rubin 1977)"]
+    EM --> MBC["Model-based clustering + BIC: mclust (1993, 2002)"]
+    EM --> EMT["Theory of EM: local contraction (2017), global for 2 components (2016–17), bad local maxima for K ≥ 3 (2016)"]
+    EM --> APP["Applications: GMM-UBM → i-vectors → x-vectors; background subtraction 1999 / 2004; mixture density networks"]
+    GMM --> MOM["Moments return: two Gaussians (2010), tensor methods (2013–14), tight 1-D rates (2015)"]
+    MOM --> LB["Lower bounds: SQ d^Ω(K) (2017), LWE-based hardness (2021–22)"]
+    GMM --> SEP["Provable clustering by separation: Dasgupta 1999 → spectral 2002 → sum-of-squares 2018 → Liu–Li 2022"]
+    GMM --> RP["Robust (2016–22) and private (2019–23) learners"]
+    GMM --> BAYES["Bayesian: Dirichlet-process mixtures (1974–2000); mixtures of finite mixtures fix K (2018)"]
+```
+
 ## 2. Three learning goals with different answers
 
 | Goal | Meaning | Rough state of the art |

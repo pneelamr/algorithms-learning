@@ -106,7 +106,7 @@ stateDiagram-v2
     Check --> Degenerate: some Nk ≈ 0 or Σk near-singular
     Degenerate --> EStep: reinitialize component
     Check --> Done: Δℓ < tol
-    Done --> [*]: keep best of n_init runs; select K by BIC / held-out ℓ
+    Done --> [*]: keep best of n_init runs, then select K by BIC or held-out ℓ
 ```
 
 ## 11. Annotated pseudocode (log-domain, full covariance)

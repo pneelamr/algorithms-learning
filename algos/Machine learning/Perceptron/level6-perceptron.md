@@ -21,6 +21,29 @@
 - **Computational learning theory of halfspaces:** noise models, hardness, LP connections.
 - **Neural networks:** the perceptron is the unit; its margin theory reappears in the implicit bias of gradient descent.
 
+**Map of the field.** How the lines of work in this file connect:
+
+```mermaid
+flowchart TD
+    MCP["McCulloch and Pitts 1943: threshold units"] --> P["Perceptron: Rosenblatt 1957–58; convergence proofs 1962"]
+    P --> LIM["Minsky and Papert 1969: single-layer limits (parity, connectedness)"]
+    P --> OL["Online learning"]
+    OL --> WIN["Winnow 1988: multiplicative updates"]
+    OL --> PA["Passive-aggressive 2006, confidence-weighted 2008"]
+    OL --> OCO["Online convex optimization 2003"]
+    OL --> STRUCT["Structured perceptron (Collins 2002)"]
+    P --> HS["Learning halfspaces"]
+    HS --> LP["LP feasibility: rescaled perceptron 2004, smooth perceptron 2012"]
+    HS --> NOISE["Noise: random 1998, Massart 2019; agnostic is NP-hard (2006)"]
+    P --> NET["Neural networks"]
+    LIM --> MLP["Multilayer perceptron + backpropagation: hidden layers escape the limits"]
+    NET --> MLP
+    NET --> IB["Implicit bias: GD on logistic loss → max-margin direction (2018)"]
+    P --> SM["Statistical mechanics: Gardner capacity α_c = 2 (1988), minover (1987)"]
+    SM --> SVM["Max-margin separators: SVM"]
+    IB --> SVM
+```
+
 ## 2. Online-learning descendants
 
 - **Winnow** (Littlestone 1988) uses multiplicative updates and gets O(k log d) mistakes for disjunctions of k out of d Boolean variables, where the perceptron can be forced into Ω(d) mistakes. Kivinen, Warmuth & Auer (1997) formalized the trade-off: additive updates win for dense targets and sparse inputs, multiplicative updates for sparse targets and dense inputs. Both are instances of mirror descent with different regularizers.

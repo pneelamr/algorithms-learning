@@ -18,6 +18,24 @@ Current research sits where the classical picture breaks or is repurposed:
 - corrupted labels, privacy, compression (coresets);
 - the logistic loss as a building block (softmax heads, preference learning, calibration).
 
+**Map of the field.** How the lines of work in this file connect:
+
+```mermaid
+flowchart TD
+    ORIG["Logistic curve (Verhulst 1838), logit (Berkson 1944), regression model (Cox 1958)"]
+    ORIG --> GLM["GLMs (Nelder and Wedderburn 1972): convex MLE, IRLS, Wald / LR / score tests"]
+    GLM --> HD["d comparable to n: MLE biased outward (Sur–Candès 2019), existence threshold (2020)"]
+    GLM --> SPARSE["d ≫ n: ℓ1-penalized fit (2012), debiased lasso inference (2014)"]
+    GLM --> ONL["Online: proper learners pay e^B (2014) → improper O(d log(BT)) (2018)"]
+    GLM --> IB["Implicit bias: GD → max-margin direction (2018), deep homogeneous nets (2020)"]
+    GLM --> ROB["Robustness: convex losses vs label noise (2010), adversarial training as ℓ1 margin"]
+    GLM --> PRIV["Privacy and compression: objective perturbation (2008–11), coresets (2016–18)"]
+    GLM --> MOD["The logistic loss inside modern ML"]
+    MOD --> HEAD["Softmax heads, linear probes, temperature scaling (2017)"]
+    MOD --> PREF["Bradley–Terry 1952 → RLHF reward models (2022) → DPO (2023)"]
+    MOD --> CRF["Maximum-entropy models, CRFs (2001)"]
+```
+
 ## 2. High-dimensional logistic regression
 
 **Proportional regime.** For Gaussian designs with d/n → κ (below the existence threshold described next) and signal strength γ² = Var(xᵀw*), Sur & Candès (2019) show that the MLE is **biased outward**, ŵ ≈ α*·w* with α* > 1, with variance exceeding the classical I⁻¹. The LR statistic for a null coefficient converges to a *rescaled* χ²₁ rather than χ²₁, so textbook p-values are anti-conservative. The constants come from a system of nonlinear equations derived via approximate message passing; Zhao, Sur & Candès (2022) extend this to general covariances.

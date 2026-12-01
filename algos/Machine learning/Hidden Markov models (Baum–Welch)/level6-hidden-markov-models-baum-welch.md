@@ -23,6 +23,25 @@ The HMM survives as the reference generative sequence model and as a component, 
 
 Inference is closed: forward–backward and Viterbi are exact and near-optimal in the worst case (§7). Research concentrates on **learning**, meaning provable algorithms, the behaviour of EM, and priors, and on **scaling** to huge state spaces.
 
+**Map of the field.** How the lines of work in this file connect:
+
+```mermaid
+flowchart TD
+    BAUM["Baum et al. 1966–70: HMMs, forward–backward, Baum–Welch"]
+    BAUM --> SPEECH["Speech: DRAGON 1975, IBM 1976, Rabiner tutorial 1989"]
+    SPEECH --> HYB["Hybrid DNN-HMM (2012)"]
+    HYB --> E2E["End to end: CTC 2006, RNN-T 2012, attention, Whisper 2022"]
+    BAUM --> TAG["POS tagging: Church and DeRose 1988, Baum–Welch tagger 1992, TnT 2000"]
+    TAG --> DISC["Discriminative successors: MEMM 2000, CRF 2001, structured perceptron 2002, BiLSTM-CRF"]
+    BAUM --> LEARN["Learning theory"]
+    LEARN --> EMF["Why EM fails at tag induction: Merialdo 1994, Johnson 2007"]
+    LEARN --> SPEC["Spectral and tensor methods (2009–14)"]
+    LEARN --> LOC["Local convergence of Baum–Welch (2017)"]
+    BAUM --> EXT["Extensions: factorial, semi-Markov, HDP-HMM 2006, sticky HDP-HMM 2011"]
+    BAUM --> BIO["Biology: profile HMMs 1994, HMMER, GENSCAN 1997, PSMC 2011"]
+    BAUM --> SCALE["Scale: Viterbi O(TN²) optimal under conjectures (2017), large-state HMM language models (2020)"]
+```
+
 ## 2. Why EM fails at unsupervised POS induction
 
 - **Merialdo (1994).** Initializing from a supervised model and then running Baum–Welch on untagged text *lowered* tagging accuracy once more than a little labelled data was available. Maximum likelihood and tagging accuracy are different objectives.

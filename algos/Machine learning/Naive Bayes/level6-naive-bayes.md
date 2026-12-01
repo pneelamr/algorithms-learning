@@ -17,6 +17,20 @@ As an estimator NB is fully understood: closed-form maximum likelihood or Dirich
 - **How** to combine generative and discriminative training.
 - The return of **generative classifiers** built from deep generative models, which classify by Bayes' rule exactly as NB does.
 
+**Map of the field.** How the lines of work in this file connect:
+
+```mermaid
+flowchart TD
+    EARLY["Independence-based Bayes classifiers: Maron 1961, Warner et al. 1961"] --> NB["Naive Bayes: closed-form counts"]
+    NB --> SPAM["Spam filtering: Sahami et al. 1998, Graham 2002"]
+    SPAM --> ADV["Adversarial ML testbed: Dalvi et al. 2004, Lowd and Meek 2005, poisoning 2008"]
+    NB --> WHY["Why it works: 0–1 optimality under dependence (Domingos and Pazzani 1997, Zhang 2004)"]
+    NB --> HD["High dimensions: independence rule beats LDA (Bickel and Levina 2004), FAIR (2008)"]
+    NB --> GD["Generative vs discriminative: Ng and Jordan 2001 → hybrids 2003–06"]
+    GD --> DEEP["Deep generative classifiers: LSTM 2017, noisy-channel prompting 2022, diffusion 2023"]
+    NB --> COUNTS["Sufficient statistics are counts: easy privacy, federation, streaming; fair NB (2010)"]
+```
+
 ## 2. Optimality theory under dependence
 
 - **0–1 optimality region.** Domingos & Pazzani (1997) showed that NB is optimal under zero-one loss for some distributions with strong dependencies (e.g. conjunctions and disjunctions), and argued the region of optimality is much larger than the region of conditional independence.

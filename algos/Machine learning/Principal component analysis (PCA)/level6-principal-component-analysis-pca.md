@@ -15,6 +15,24 @@ PCA is the oldest method in this registry's machine learning list (Pearson 1901;
 - data that is corrupted, streaming, distributed or private;
 - structure that isn't linear.
 
+**Map of the field.** How the lines of work in this file connect:
+
+```mermaid
+flowchart TD
+    CORE["Classical PCA: Pearson 1901, Hotelling 1933; fixed d, n → ∞ theory (Anderson 1963)"]
+    CORE --> HD["High-dimensional: spiked model (Johnstone 2001), BBP transition (2005)"]
+    HD --> SHR["Eigenvalue shrinkage (2018), singular-value threshold 4/√3 (2014)"]
+    CORE --> SP["Sparse PCA: SDP relaxation 2007, SPCA 2006"]
+    SP --> GAP["Computational–statistical gap via planted clique (Berthet–Rigollet 2013)"]
+    CORE --> ROB["Robust PCA"]
+    ROB --> PCP["Sparse corruptions: principal component pursuit (2011)"]
+    ROB --> ADV["Adversarial rows: robust statistics (2016)"]
+    CORE --> STR["Streaming and sketching: Oja 1982 → near-optimal Oja (2016); Frequent Directions; randomized SVD (2011)"]
+    CORE --> PRIV["Private PCA (2013–14), fair PCA (2018)"]
+    CORE --> NL["Nonlinear successors: kernel PCA 1998, autoencoders 1989 / 2006, ICA, NMF"]
+    NL --> VIS["Manifold learning and t-SNE / UMAP, usually run on PCA-reduced inputs"]
+```
+
 ## 2. High-dimensional PCA: the spiked model and the BBP transition
 
 **Model.** Johnstone's (2001) spiked covariance model is Σ = I + Σⱼ θⱼvⱼvⱼᵀ, studied in the proportional regime d/n → γ ∈ (0, ∞).

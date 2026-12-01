@@ -16,6 +16,25 @@ Research today sits in three places:
 - **Representation.** k-NN is only as good as its metric. Most modern "k-NN" is k-NN over a learned embedding, and the interesting questions are about that combination.
 - **Refined statistics.** Optimal weighting, adaptive k, general metric spaces, and robustness and privacy guarantees.
 
+**Map of the field.** How the lines of work in this file connect:
+
+```mermaid
+flowchart TD
+    NN["NN rule: Fix and Hodges 1951; Cover and Hart 1967, error ≤ 2× Bayes"]
+    NN --> STAT["Statistics: Stone 1977 consistency → optimal weights (Samworth 2012), adaptive k"]
+    NN --> SEARCH["Neighbor search"]
+    SEARCH --> LOWD["Low d: k-d trees 1975–77, Arya et al. 1998, cover trees 2006"]
+    SEARCH --> LSH["LSH 1998 → Andoni–Indyk 2006 (ρ = 1/c²) → data-dependent hashing 2015"]
+    SEARCH --> GRAPH["Graph indexes: NSW 2014, HNSW 2016, NSG and DiskANN 2019"]
+    SEARCH --> PQ["Quantization: product quantization 2011, FAISS 2017, ScaNN 2020"]
+    SEARCH --> HARD["Hardness: SETH rules out fast exact search in high d; Rubinstein 2018"]
+    NN --> REP["Learned metrics: NCA 2004, LMNN 2009, triplet loss 2015"]
+    REP --> FEW["Few-shot: matching and prototypical networks"]
+    REP --> RAG["Retrieval: kNN-LM 2020, RAG and RETRO"]
+    GRAPH --> RAG
+    PQ --> RAG
+```
+
 ## 2. Statistical frontiers
 
 - **Optimal weighting.** Among weighted NN classifiers Σᵢ wᵢ 1[Y₍ᵢ₎ = 1] with weights on neighbor *ranks*, Samworth (2012) derived the asymptotically optimal weights for d-dimensional twice-differentiable η. They improve on uniform k-NN's excess risk by a constant factor that depends on d. The bagged 1-NN classifier is itself a weighted NN rule with geometrically decaying weights (Biau, Cérou & Guyader 2010).

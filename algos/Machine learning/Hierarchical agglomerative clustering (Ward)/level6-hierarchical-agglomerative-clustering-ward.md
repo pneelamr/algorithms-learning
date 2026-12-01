@@ -18,6 +18,20 @@ For decades, theory treated hierarchical clustering as a procedure without an ob
 
 Separately, **scale** has pushed HAC into parallel and graph-based settings with billions of points.
 
+**Map of the field.** How the lines of work in this file connect:
+
+```mermaid
+flowchart TD
+    W["Ward 1963: greedy minimum-variance merges"] --> NNC["Nearest-neighbour chain: exact, O(n²)"]
+    W --> APX["As a k-means heuristic: 2-approximation when well separated, Ω((3/2)ᵈ) worst case (2019)"]
+    W --> OBJ["Objectives for whole hierarchies: Dasgupta 2016"]
+    OBJ --> SC["Recursive sparsest cut O(√log n); no constant factor under SSE (2017)"]
+    OBJ --> AVG["Average linkage: 1/3 for the revenue dual (2017)"]
+    W --> STAT["Statistics: cluster trees (Hartigan 1981), selective p-values (Gao, Bien and Witten 2020 / 2024)"]
+    W --> SCALE["Scale: approximate subquadratic HAC (2019); ParHAC 2022 and TeraHAC 2024 for average linkage"]
+    W --> VAR["Variants: contiguity-constrained Ward, hyperbolic relaxations (2019–20), model-based agglomeration (1998)"]
+```
+
 *Note on the running example:* Ward builds *similarity trees* of genes or samples. Evolutionary (phylogenetic) trees are normally built with neighbour-joining (Saitou & Nei 1987), UPGMA under a molecular clock, or likelihood/Bayesian methods. Ward has no evolutionary model, and its tree should not be read as ancestry.
 
 ## 2. How good is Ward as a k-means heuristic?

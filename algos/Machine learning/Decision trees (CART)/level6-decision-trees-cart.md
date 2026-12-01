@@ -27,6 +27,23 @@ Loh (2014) surveys the fifty-year history.
 4. **differentiable and hybrid** trees;
 5. the **interpretability and fairness** questions that decision rules raise in high-stakes uses like lending.
 
+**Map of the field.** How the lines of work in this file connect:
+
+```mermaid
+flowchart TD
+    AID["AID 1963 → THAID 1972 → CHAID 1980"] --> CART["CART 1984: binary splits, impurity, cost-complexity pruning"]
+    ID3["ID3 1986 → C4.5 1993"] -.- CART
+    CART --> UNB["Unbiased split selection: QUEST 1997, GUIDE 2002, conditional inference trees 2006"]
+    CART --> ENS["Ensembles: random forests, gradient boosting (XGBoost, LightGBM, CatBoost)"]
+    ENS --> TAB["Tabular benchmarks: trees vs deep nets (2022), TabPFN (2023)"]
+    CART --> OPT["Optimal trees: NP-hard (1976) → MIP 2017, DL8.5 and GOSDT 2020, MurTree 2022"]
+    OPT --> RASH["Rashomon sets of near-optimal trees (2022)"]
+    CART --> LT["Learning theory: top-down induction as boosting (Kearns–Mansour 1996)"]
+    CART --> STAT["Statistics: consistency (2015, 2024), honest and causal trees (2016–18)"]
+    CART --> EXT["Extensions: oblique, model trees (M5, MOB), soft and differentiable trees (HME 1994, NODE 2019)"]
+    CART --> INT["Interpretability: adverse-action reasons, Rudin 2019, fairness constraints"]
+```
+
 ## 2. Optimal decision trees
 
 Greedy CART can be far from the best tree of its size, and the NP-hardness of exact minimization (Hyafil & Rivest 1976; inapproximability: Sieling 2008) once made optimal trees seem out of reach. Since about 2017, solver and search advances have made **optimal sparse trees** practical for small depths:

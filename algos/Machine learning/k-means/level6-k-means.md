@@ -17,6 +17,23 @@ The objective goes back to Steinhaus (1956) and Lloyd's 1957 Bell Labs memo (pub
 
 Meanwhile k-means has become infrastructure inside other systems: vector search indexes, tokenizers for images and audio, and self-supervised learning.
 
+**Map of the field.** How the lines of work in this file connect:
+
+```mermaid
+flowchart TD
+    KM["k-means objective: Steinhaus 1956, Lloyd 1957 / 1982, MacQueen 1967"]
+    KM --> APX["Approximation: local search 9 + ε (2004) → ≈ 6.357 (2017) → ≈ 5.9 (2022)"]
+    KM --> HARD["Hardness: APX-hard (2015), inapproximability ≈ 1.0013–1.07"]
+    APX --- GAP["Open: the gap between ≈ 1.07 and ≈ 5.9"]
+    HARD --- GAP
+    KM --> PTAS["PTAS for fixed k (2004) or fixed d (2016)"]
+    KM --> CORE["Coresets: 2004 → independent of n and d (2011–13) → near-optimal size (2021)"]
+    KM --> SEED["Seeding: k-means++ Θ(log k), k-means‖ (2012), local search to O(1) (2019)"]
+    KM --> BWC["Beyond worst case: stability (2006), Gaussian mixtures (2010), Peng–Wei SDP (2007)"]
+    KM --> INF["Inside ML: IVF and product quantization (2011), VQ-VAE 2017, HuBERT 2021, DeepCluster 2018 → SwAV 2020"]
+    KM --> CON["Constrained: fair (2017), private (2020), explainable threshold trees (2020)"]
+```
+
 ## 2. Approximation algorithms and hardness
 
 **Upper bounds (polynomial time, Euclidean, k part of input).**
