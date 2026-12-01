@@ -3,10 +3,10 @@
 Layered explanations of algorithms, each written at six depths: from a one-analogy ELI5 up to researcher-level notes on state-of-the-art variants and open problems. Topics are grouped by domain:
 
 - **Combinatorial optimization:** 22 algorithms for the Traveling Salesman Problem (TSP), from exact solvers through metaheuristics. All 6 levels written.
-- **Machine learning:** 18 classic algorithms, from PCA to Isolation Forest, all available in Python by 2016. Registered; explanations not written yet.
+- **Machine learning:** 18 classic algorithms, from PCA to Isolation Forest, all available in Python by 2016. PCA is written at all 6 levels; the other 17 are queued.
 - **Game AI:** 3 ensembles that trace game-playing AI from simple greedy play to multi-agent reinforcement learning. All 6 levels written.
 
-So far that is 150 Markdown files: 25 topics × 6 levels.
+So far that is 156 Markdown files: 26 topics × 6 levels.
 
 ## The six levels
 
@@ -81,11 +81,11 @@ The TSP tables follow a deliberate progression. **Exact** methods are optimal bu
 
 ## Machine learning
 
-Classic algorithms that had a mainstream Python implementation by the end of 2016, in order of first publication. "First in Python" is the scikit-learn release that added it, per scikit-learn's changelog. Explanations for these are not written yet, so there are no links.
+Classic algorithms that had a mainstream Python implementation by the end of 2016, in order of first publication. "First in Python" is the scikit-learn release that added it, per scikit-learn's changelog. Rows with links have been written; rows marked — are queued.
 
 | Algorithm | Kind | Introduced | First in Python | Levels |
 |---|---|---|---|---|
-| Principal component analysis (PCA) | Unsupervised · dimensionality reduction | Pearson 1901, Hotelling 1933 | scikit-learn 0.5, Oct 2010 | — |
+| [Principal component analysis (PCA)](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/) | Unsupervised · dimensionality reduction | Pearson 1901, Hotelling 1933 | scikit-learn 0.5, Oct 2010 | [1](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/level1-principal-component-analysis-pca.md) · [2](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/level2-principal-component-analysis-pca.md) · [3](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/level3-principal-component-analysis-pca.md) · [4](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/level4-principal-component-analysis-pca.md) · [5](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/level5-principal-component-analysis-pca.md) · [6](algos/Machine%20learning/Principal%20component%20analysis%20%28PCA%29/level6-principal-component-analysis-pca.md) |
 | k-nearest neighbors | Supervised · classification & regression | Fix & Hodges 1951, Cover & Hart 1967 | scikit-learn 0.4, Aug 2010 | — |
 | k-means | Unsupervised · clustering | Lloyd 1957, MacQueen 1967 | scikit-learn 0.5, Oct 2010 | — |
 | Perceptron | Supervised · linear classifier | Rosenblatt 1958 | scikit-learn 0.11, May 2012 | — |
