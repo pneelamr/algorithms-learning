@@ -3,10 +3,10 @@
 Layered explanations of algorithms, each written at six depths: from a one-analogy ELI5 up to researcher-level notes on state-of-the-art variants and open problems. Topics are grouped by domain:
 
 - **Combinatorial optimization:** 22 algorithms for the Traveling Salesman Problem (TSP), from exact solvers through metaheuristics. All 6 levels written.
-- **Machine learning:** 18 classic algorithms, from PCA to Isolation Forest, all available in Python by 2016. 17 of 18 written at all 6 levels; the rest are queued.
+- **Machine learning:** 18 classic algorithms, from PCA to Isolation Forest, all available in Python by 2016. All 6 levels written.
 - **Game AI:** 3 ensembles that trace game-playing AI from simple greedy play to multi-agent reinforcement learning. All 6 levels written.
 
-So far that is 252 Markdown files: 42 topics × 6 levels.
+That makes 258 Markdown files: 43 topics × 6 levels.
 
 ## The six levels
 
@@ -81,7 +81,7 @@ The TSP tables follow a deliberate progression. **Exact** methods are optimal bu
 
 ## Machine learning
 
-Classic algorithms that had a mainstream Python implementation by the end of 2016, in order of first publication. "First in Python" is the scikit-learn release that added it, per scikit-learn's changelog. Rows with links have been written; rows marked — are queued.
+Classic algorithms that had a mainstream Python implementation by the end of 2016, in order of first publication. "First in Python" is the scikit-learn release that added it, per scikit-learn's changelog.
 
 | Algorithm | Kind | Introduced | First in Python | Levels |
 |---|---|---|---|---|
@@ -102,7 +102,7 @@ Classic algorithms that had a mainstream Python implementation by the end of 201
 | [Random forest](algos/Machine%20learning/Random%20forest/) | Supervised · bagging | Breiman 2001 | scikit-learn 0.10, Jan 2012 | [1](algos/Machine%20learning/Random%20forest/level1-random-forest.md) · [2](algos/Machine%20learning/Random%20forest/level2-random-forest.md) · [3](algos/Machine%20learning/Random%20forest/level3-random-forest.md) · [4](algos/Machine%20learning/Random%20forest/level4-random-forest.md) · [5](algos/Machine%20learning/Random%20forest/level5-random-forest.md) · [6](algos/Machine%20learning/Random%20forest/level6-random-forest.md) |
 | [Gradient boosting](algos/Machine%20learning/Gradient%20boosting/) | Supervised · boosting | Friedman 2001 | scikit-learn 0.11, May 2012 | [1](algos/Machine%20learning/Gradient%20boosting/level1-gradient-boosting.md) · [2](algos/Machine%20learning/Gradient%20boosting/level2-gradient-boosting.md) · [3](algos/Machine%20learning/Gradient%20boosting/level3-gradient-boosting.md) · [4](algos/Machine%20learning/Gradient%20boosting/level4-gradient-boosting.md) · [5](algos/Machine%20learning/Gradient%20boosting/level5-gradient-boosting.md) · [6](algos/Machine%20learning/Gradient%20boosting/level6-gradient-boosting.md) |
 | [t-SNE](algos/Machine%20learning/t-SNE/) | Unsupervised · visualization | van der Maaten & Hinton 2008 | scikit-learn 0.15, Jul 2014 | [1](algos/Machine%20learning/t-SNE/level1-t-sne.md) · [2](algos/Machine%20learning/t-SNE/level2-t-sne.md) · [3](algos/Machine%20learning/t-SNE/level3-t-sne.md) · [4](algos/Machine%20learning/t-SNE/level4-t-sne.md) · [5](algos/Machine%20learning/t-SNE/level5-t-sne.md) · [6](algos/Machine%20learning/t-SNE/level6-t-sne.md) |
-| Isolation Forest | Unsupervised · anomaly detection | Liu, Ting & Zhou 2008 | scikit-learn 0.18, Sep 2016 | — |
+| [Isolation Forest](algos/Machine%20learning/Isolation%20Forest/) | Unsupervised · anomaly detection | Liu, Ting & Zhou 2008 | scikit-learn 0.18, Sep 2016 | [1](algos/Machine%20learning/Isolation%20Forest/level1-isolation-forest.md) · [2](algos/Machine%20learning/Isolation%20Forest/level2-isolation-forest.md) · [3](algos/Machine%20learning/Isolation%20Forest/level3-isolation-forest.md) · [4](algos/Machine%20learning/Isolation%20Forest/level4-isolation-forest.md) · [5](algos/Machine%20learning/Isolation%20Forest/level5-isolation-forest.md) · [6](algos/Machine%20learning/Isolation%20Forest/level6-isolation-forest.md) |
 
 ## Game-AI ensembles
 
