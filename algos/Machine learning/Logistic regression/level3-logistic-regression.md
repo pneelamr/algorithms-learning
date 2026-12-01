@@ -119,7 +119,7 @@ The penalty falls every step and settles at **2.972**. That is the lowest possib
 
   | After step | 10 | 100 | 1,000 | 10,000 | 100,000 |
   |---|---|---|---|---|---|
-  | w | 0.77 | 1.66 | 3.51 | 5.74 | 8.04 |
+  | w | 0.77 | 1.65 | 3.51 | 5.74 | 8.04 |
   | Penalty | 1.888 | 0.662 | 0.094 | 0.010 | 0.001 |
 
   The weight never stops growing and the probabilities race to 0 and 1. The fix is **regularization**: add a small charge for big weights, such as ½·w², to the penalty. Then the bottom is finite (here w = 1.14, b = −1.90) and the probabilities stay sensible.

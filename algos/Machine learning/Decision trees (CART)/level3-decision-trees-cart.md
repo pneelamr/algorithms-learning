@@ -86,7 +86,7 @@ The winner, by a clear margin, is **"Missed payments ≥ 2?"**.
 
 ## Step 5 — The second question
 
-The incomes in the No branch are 22, 26, 34, 41, 53, 68, 80. The best candidates:
+The incomes in the No branch are 22, 26, 34, 41, 53, 68, 80. The three best questions, plus the only missed-payments question left:
 
 | Question (within the No branch) | Left (repaid / total) | Right (repaid / total) | Score |
 |---|---|---|---|

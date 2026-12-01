@@ -83,7 +83,7 @@ Multiply the prior by each word's probability, treating the words as independent
 
 These are not probabilities yet, just two numbers to compare. Divide by their sum:
 
-  P(spam | "free lunch tomorrow") = 0.000214 / (0.000214 + 0.000564) = **0.276**
+  P(spam | "free lunch tomorrow") = 0.000214 / (0.000214 + 0.000564) = **0.275**
 
 Verdict: **ham, with 72% confidence.** "free" pulled toward spam, but "lunch" and "tomorrow" pulled harder toward ham.
 
@@ -93,7 +93,7 @@ Start from the **prior odds** of spam, 3 : 4 = 0.75, and multiply by each word's
 
   0.75 × 4.60 (free) × 0.38 (lunch) × 0.29 (tomorrow) = **0.380**
 
-Odds of 0.380 mean P(spam) = 0.380 / (1 + 0.380) = **0.276**, the same answer. This is Bayes' rule in its most useful form: **posterior odds = prior odds × the product of the evidence ratios.**
+Odds of 0.380 mean P(spam) = 0.380 / (1 + 0.380) = **0.275**, the same answer. This is Bayes' rule in its most useful form: **posterior odds = prior odds × the product of the evidence ratios.**
 
 ## Step 7 — A second email: "win money now"
 
@@ -106,7 +106,7 @@ Odds of 0.380 mean P(spam) = 0.380 / (1 + 0.380) = **0.276**, the same answer. T
 A real email has hundreds of words, and multiplying hundreds of numbers like 0.001 underflows to 0 on a computer. Adding logarithms instead gives the same comparison:
 
 - "free lunch tomorrow": log spam score = ln(3/7) + ln 0.2 + ln 0.05 + ln 0.05 = **−8.448**; log ham score = **−7.481**.
-- Ham is bigger by 0.967, so P(spam) = 1 / (1 + e^0.967) = **0.276** again.
+- Ham is bigger by 0.967, so P(spam) = 1 / (1 + e^0.967) = **0.275** again.
 
 ## Why it works
 
@@ -117,6 +117,6 @@ A real email has hundreds of words, and multiplying hundreds of numbers like 0.0
 ## Where it can go wrong
 
 - **Double-counting evidence.** "free money" gives P(spam) = 0.856. Repeat the same words, "free free money money", and it jumps to **0.979**, though no new information arrived. Correlated words ("free" and "prize" usually appear together) cause the same inflation. With six spammy words, "free prize money cash win now" scores **0.988** from just seven training emails. The *ranking* is sensible, but the confidence isn't.
-- **The smoothing amount changes the answer.** With +0.1 instead of +1, "free lunch tomorrow" drops from 0.276 to **0.072** and "win money now" rises from 0.774 to **0.972**. With tiny data, the made-up counts are a large part of the evidence. In practice the amount is tuned on held-out emails.
+- **The smoothing amount changes the answer.** With +0.1 instead of +1, "free lunch tomorrow" drops from 0.275 to **0.072** and "win money now" rises from 0.774 to **0.972**. With tiny data, the made-up counts are a large part of the evidence. In practice the amount is tuned on held-out emails.
 - **Order and negation are invisible.** "Free lunch tomorrow?" and "Tomorrow, lunch free" score identically.
 - **Unseen words carry no evidence.** A word outside the training vocabulary ("fr3e") is simply skipped, which is exactly how spammers dodge word-count filters.

@@ -60,7 +60,7 @@ an S-curve from 0 to 1 with σ(0) = 0.5. Its slope has a neat form: σ′(z) = �
 | h₂ | w₂₁ = 0.3 | w₂₂ = 0.6 | b₂ = −0.2 |
 | output | v₁ = 0.7 | v₂ = −0.5 | c = 0.2 |
 
-At the start the outputs for a, b, c, d are 0.585, 0.550, 0.596, 0.562: all near 0.5, so the network knows nothing yet. Average loss = 0.705.
+At the start the outputs for a, b, c, d are 0.585, 0.549, 0.596, 0.562: all near 0.5, so the network knows nothing yet. Average loss = 0.705.
 
 ## Step 3 — Forward pass on one example
 
@@ -104,7 +104,7 @@ Each training step now averages the slopes over all four examples, then updates 
 
 | Step | Average loss | Outputs a, b, c, d (targets 0, 1, 1, 0) |
 |---|---|---|
-| 0 | 0.705 | 0.585, 0.550, 0.596, 0.562 |
+| 0 | 0.705 | 0.585, 0.549, 0.596, 0.562 |
 | 100 | 0.693 | 0.510, 0.485, 0.515, 0.490 |
 | 500 | 0.691 | 0.508, 0.480, 0.523, 0.490 |
 | 700 | 0.596 | 0.457, 0.394, 0.735, 0.413 |
