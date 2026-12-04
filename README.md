@@ -3,10 +3,10 @@
 Layered explanations of algorithms, each written at six depths: from a one-analogy ELI5 up to researcher-level notes on state-of-the-art variants and open problems. Topics are grouped by domain:
 
 - **Combinatorial optimization:** 22 algorithms for the Traveling Salesman Problem (TSP), from exact solvers through metaheuristics. All 6 levels written.
-- **Machine learning:** 18 classic algorithms, from PCA to Isolation Forest, all available in Python by 2016. All 6 levels written.
+- **Machine learning:** 18 classic algorithms available in Python by 2016, from PCA to Isolation Forest, and 16 from 2017 on, from HNSW to Mamba. 18 of 34 written at all 6 levels; the rest are queued.
 - **Game AI:** 3 ensembles that trace game-playing AI from simple greedy play to multi-agent reinforcement learning. All 6 levels written.
 
-That makes 258 Markdown files: 43 topics × 6 levels.
+So far that is 258 Markdown files: 43 topics × 6 levels.
 
 ## The six levels
 
@@ -81,6 +81,8 @@ The TSP tables follow a deliberate progression. **Exact** methods are optimal bu
 
 ## Machine learning
 
+### Classic: in Python by 2016
+
 Classic algorithms that had a mainstream Python implementation by the end of 2016, in order of first publication. "First in Python" is the scikit-learn release that added it, per scikit-learn's changelog.
 
 | Algorithm | Kind | Introduced | First in Python | Levels |
@@ -103,6 +105,29 @@ Classic algorithms that had a mainstream Python implementation by the end of 201
 | [Gradient boosting](algos/Machine%20learning/Gradient%20boosting/) | Supervised · boosting | Friedman 2001 | scikit-learn 0.11, May 2012 | [1](algos/Machine%20learning/Gradient%20boosting/level1-gradient-boosting.md) · [2](algos/Machine%20learning/Gradient%20boosting/level2-gradient-boosting.md) · [3](algos/Machine%20learning/Gradient%20boosting/level3-gradient-boosting.md) · [4](algos/Machine%20learning/Gradient%20boosting/level4-gradient-boosting.md) · [5](algos/Machine%20learning/Gradient%20boosting/level5-gradient-boosting.md) · [6](algos/Machine%20learning/Gradient%20boosting/level6-gradient-boosting.md) |
 | [t-SNE](algos/Machine%20learning/t-SNE/) | Unsupervised · visualization | van der Maaten & Hinton 2008 | scikit-learn 0.15, Jul 2014 | [1](algos/Machine%20learning/t-SNE/level1-t-sne.md) · [2](algos/Machine%20learning/t-SNE/level2-t-sne.md) · [3](algos/Machine%20learning/t-SNE/level3-t-sne.md) · [4](algos/Machine%20learning/t-SNE/level4-t-sne.md) · [5](algos/Machine%20learning/t-SNE/level5-t-sne.md) · [6](algos/Machine%20learning/t-SNE/level6-t-sne.md) |
 | [Isolation Forest](algos/Machine%20learning/Isolation%20Forest/) | Unsupervised · anomaly detection | Liu, Ting & Zhou 2008 | scikit-learn 0.18, Sep 2016 | [1](algos/Machine%20learning/Isolation%20Forest/level1-isolation-forest.md) · [2](algos/Machine%20learning/Isolation%20Forest/level2-isolation-forest.md) · [3](algos/Machine%20learning/Isolation%20Forest/level3-isolation-forest.md) · [4](algos/Machine%20learning/Isolation%20Forest/level4-isolation-forest.md) · [5](algos/Machine%20learning/Isolation%20Forest/level5-isolation-forest.md) · [6](algos/Machine%20learning/Isolation%20Forest/level6-isolation-forest.md) |
+
+### From 2017 on
+
+Algorithms that reached Python from 2017 on, in order of publication. Most arrived with their paper, as the authors' code. "First in Python" is the first public Python release: the package's first PyPI upload, or the first commit in its GitHub repository. Three sit just before the line: GCN, SHAP and LightGBM had Python code in late 2016 but missed the classic list. RLHF is placed by its language-model form (2022), after PPO and GPT, which it builds on. Rows with links have been written; rows marked — are queued.
+
+| Algorithm | Kind | Introduced | First in Python | Levels |
+|---|---|---|---|---|
+| Hierarchical navigable small world graphs (HNSW) | Unsupervised · approximate nearest-neighbor search | Malkov & Yashunin 2016 (arXiv; TPAMI 2018) | `nmslib` 1.6.3 on PyPI, Jun 2017 | — |
+| Graph convolutional networks (GCN) | Semi-supervised · graph neural network | Kipf & Welling 2017 (arXiv 2016) | Authors' TensorFlow code, Nov 2016; PyTorch Geometric, May 2018 | — |
+| Shapley additive explanations (SHAP) | Model explanation · feature attribution | Lundberg & Lee 2017, building on Shapley 1953 | `shap` 0.1 on PyPI, Dec 2016 | — |
+| LightGBM | Supervised · boosting | Ke et al. 2017 | Python package on GitHub, Nov 2016; PyPI 2.0.2, Jun 2017 | — |
+| Transformer (self-attention) | Sequence model · neural network architecture | Vaswani et al. 2017 | Tensor2Tensor 1.0, Jun 2017 | — |
+| Proximal policy optimization (PPO) | Reinforcement learning · policy gradient | Schulman et al. 2017 | OpenAI Baselines, Jul 2017 | — |
+| CatBoost | Supervised · boosting | Prokhorenkova et al. 2018 (arXiv 2017) | `catboost` 0.1.1 on PyPI, Jul 2017 | — |
+| UMAP | Unsupervised · visualization | McInnes, Healy & Melville 2018 | `umap-learn` 0.1.0 on PyPI, Nov 2017 | — |
+| Generative pre-trained transformer (GPT) | Self-supervised · language-model pretraining | Radford et al. 2018 | OpenAI `finetune-transformer-lm`, Jun 2018 | — |
+| BERT | Self-supervised · language-model pretraining | Devlin et al. 2018 | Google's `bert` repository, Oct 2018; `pytorch-pretrained-bert`, Nov 2018 | — |
+| Denoising diffusion probabilistic models (DDPM) | Unsupervised · generative model | Ho, Jain & Abbeel 2020, building on Sohl-Dickstein et al. 2015 | Authors' TensorFlow code, Jun 2020; Hugging Face `diffusers`, May 2022 | — |
+| Vision Transformer (ViT) | Supervised · image classification | Dosovitskiy et al. 2020 | Google's `vision_transformer` (JAX), Oct 2020 | — |
+| Contrastive language–image pre-training (CLIP) | Self-supervised · image–text embeddings | Radford et al. 2021 | OpenAI's `CLIP` repository, Jan 2021 | — |
+| Low-rank adaptation (LoRA) | Fine-tuning · parameter-efficient | Hu et al. 2021 | `loralib` 0.1.0 on PyPI, Sep 2021; Hugging Face PEFT, Jan 2023 | — |
+| Reinforcement learning from human feedback (RLHF) | Reinforcement learning · learning from preferences | Christiano et al. 2017; for language models, Ouyang et al. 2022 (InstructGPT) | `rl-teacher`, 2017; for language models, OpenAI `lm-human-preferences`, Sep 2019 | — |
+| Mamba (selective state-space model) | Sequence model · state-space architecture | Gu & Dao 2023 | `mamba-ssm` 1.0.1 on PyPI, Dec 2023 | — |
 
 ## Game-AI ensembles
 
