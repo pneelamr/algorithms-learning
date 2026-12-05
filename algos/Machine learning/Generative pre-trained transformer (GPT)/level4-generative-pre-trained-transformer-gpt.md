@@ -72,7 +72,7 @@ Let N_p ≈ 12·L·d² be the non-embedding parameter count (4d² for the attent
 
 | Quantity | Cost |
 |---|---|
-| Parameters | 12·L·d² + |V|·d + n·d |
+| Parameters | 12·L·d² + V·d + n·d, with V = vocabulary size |
 | Training compute | ≈ 6·N_p FLOPs per token (2 forward + 4 backward), plus an attention term ≈ 6·L·n·d per token |
 | Training activations | O(B·L·n·d + B·L·h·n²) without recomputation or fused attention |
 | Prefill of an m-token prompt | O(m·N_p + L·m²·d), parallel over positions |
