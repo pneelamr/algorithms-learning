@@ -124,12 +124,12 @@ New gradients (p − y): I **−0.762**, C **−0.579**, A **+0.421**, G and H �
 
 Histograms now use 6 rows instead of 12. The estimated totals are G = 1.225, H = 2.303 (true: 0.132 and 2.366): noisy, but the best question is still **"position ≤ 2?"** (estimated gain 3.43, true gain 2.33), the same one the full data picks.
 
-How reliable is that? Over all 84 possible samples of 3:
+How reliable is that? Over all 84 possible samples of 3 (a tie for the best question counts as a miss):
 
 | Rows used | GOSS picks the full-data question | Plain random sample of the same size |
 |---|---|---|
-| 6 of 12 | 36 / 84 = **43%** | 254 / 924 = 27% |
-| 9 of 12 (3 top + 6 sampled at weight 1.5) | 75 / 84 = **89%** | 123 / 220 = 56% |
+| 6 of 12 | 36 / 84 = **43%** | 189 / 924 = 20% |
+| 9 of 12 (3 top + 6 sampled at weight 1.5) | 75 / 84 = **89%** | 122 / 220 = 55% |
 
 Dropping the reweighting (sampled rows at weight 1) falls to 23 / 84 = 27%. Twelve rows is far too few for sampling to be safe; GOSS is meant for millions of rows, where the estimates are much tighter.
 

@@ -63,9 +63,9 @@ Repeat Steps 3–4. Each row shows the values at the start of that step, then th
 | Step | h = A · x | Positivity | Loss | B (first number) after | A after |
 |---|---|---|---|---|---|
 | 1 | 0.450 | −0.200 | 0.320 | 0.180 | (0.300, −0.100, 0.200) |
-| 2 | 0.450 | −0.119 | 0.259 | 0.342 | (0.365, −0.068, 0.265) |
+| 2 | 0.450 | −0.119 | 0.258 | 0.342 | (0.365, −0.068, 0.265) |
 | 3 | 0.596 | 0.004 | 0.178 | 0.519 | (0.467, −0.017, 0.367) |
-| 4 | 0.825 | 0.229 | 0.069 | 0.673 | (0.563, 0.032, 0.463) |
+| 4 | 0.825 | 0.228 | 0.069 | 0.673 | (0.563, 0.032, 0.463) |
 | 5 | 1.042 | 0.501 | 0.0049 | 0.724 | (0.596, 0.048, 0.496) |
 
 After the fifth update, positivity is **0.609** (target 0.60) and the loss is **0.00004**. "Sick" now reads as great. Two things grew together: B got bigger, and A turned toward the "sick" vector (every change to A was a multiple of x = (1.0, 0.5, 1.0)). The only nonzero part of B is its first number, because only the positivity output needed to change.

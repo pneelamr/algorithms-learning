@@ -90,7 +90,7 @@ The clear answer A almost doubles. The rude answer D drops from 10% to 2%. B, th
 
 ## Step 5 — Check that it really is the best
 
-For each answer, compute its **penalized score**: reward − β × ln(new chance / old chance). For A: 2.22 − ln(0.567 / 0.30) = 2.22 − 0.637 = **1.583**. Do the same for B, C and D and you get **1.583 every time**, which equals ln Z = ln 4.872.
+For each answer, compute its **penalized score**: reward − β × ln(new chance / old chance). For A: 2.22 − ln(0.567 / 0.30) = 2.22 − 0.637 = **1.583**. Do the same for B, C and D and you get the same value every time: **1.5835** before rounding, which equals ln Z = ln 4.872 and also the goal value from Step 4 (shown there as 1.584).
 
 That's the balance point. If one answer had a higher penalized score than the others, moving a little probability to it would raise the goal. When all are equal, no move helps. Compare the goal value of other policies:
 
@@ -126,7 +126,7 @@ A real chatbot can't list every possible answer and multiply. Instead it **sampl
 - sampled B: **−0.04** → slightly less likely;
 - sampled C: **−0.50**, sampled D: **−1.38** → less likely.
 
-As the policy moves, the leash penalty β × ln(new / old) is subtracted from each sample's score. At the tilted policy of Step 4, every answer's penalized score is 1.583, all the "better than average" numbers are 0, and the nudging stops. **PPO** (an earlier entry in this list) does this nudging with a clip that keeps each update small. In effect, RLHF with PPO reaches the Step 4 answer by trial and error.
+As the policy moves, the leash penalty β × ln(new / old) is subtracted from each sample's score. At the tilted policy of Step 4, every answer's penalized score is 1.5835, all the "better than average" numbers are 0, and the nudging stops. **PPO** (an earlier entry in this list) does this nudging with a clip that keeps each update small. In effect, RLHF with PPO reaches the Step 4 answer by trial and error.
 
 ## Where it goes wrong: reward hacking
 

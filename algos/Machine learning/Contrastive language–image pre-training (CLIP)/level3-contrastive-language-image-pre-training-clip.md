@@ -113,7 +113,7 @@ The second number ("dog vs cat") grew: the photo now looks more *doggy*.
 | Dog photo vs | dog caption | cat caption | car caption | Quiz A: right answer | Batch loss |
 |---|---|---|---|---|---|
 | Before | 0.963 | 0.856 | 0.612 | 0.729 | 0.178 |
-| After | 0.911 | 0.516 | 0.334 | **0.978** | **0.101** |
+| After | 0.911 | 0.516 | 0.335 | **0.978** | **0.101** |
 
 Surprise: similarity with its *own* caption went **down** (0.963 → 0.911), yet the loss fell, because the gap to the wrong caption grew from 0.107 to 0.395. **Contrastive learning cares about gaps, not about absolute similarity.**
 
@@ -123,10 +123,10 @@ A new photo of a dog in a park gives the unit arrow (0.861, 0.506, 0.051). We wa
 
 | Prompt | Unit arrow | Cosine with photo | Probability, sharpness 10 | Probability, sharpness 100 |
 |---|---|---|---|---|
-| "a photo of a dog" | (0.777, 0.621, 0.104) | **0.988** | **81.2%** | **99.99997%** |
+| "a photo of a dog" | (0.777, 0.621, 0.104) | **0.989** | **81.2%** | **99.99997%** |
 | "a photo of a bird" | (0.845, 0.169, 0.507) | 0.839 | 18.2% | 0.00003% |
 | "a photo of a cat" | (0.870, −0.490, 0.054) | 0.504 | 0.6% | ≈ 0 |
-| "a photo of a car" | (0.156, 0.052, 0.986) | 0.210 | 0.03% | ≈ 0 |
+| "a photo of a car" | (0.156, 0.052, 0.986) | 0.211 | 0.03% | ≈ 0 |
 
 No dog-labelled training photos were needed: the text encoder **wrote the classifier**. A fully trained CLIP has sharpness 100, which turns a cosine gap of 0.15 into near certainty. Two practical lessons from the CLIP paper:
 
